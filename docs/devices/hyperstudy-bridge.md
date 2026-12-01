@@ -310,6 +310,63 @@ npm run tauri build
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.9.4
+
+**Released:** 2026-12-01
+
+## 🎉 HyperStudy Bridge v0.9.4
+
+^[[1m# Changelog for v0.9.4^[[0m
+
+**Changes since v0.9.3**
+
+## 🐛 Bug Fixes
+- move the SDK helper to frenztoolkit 0.3.3 (#129) (4a81c71)
+- openfrenz works with HyperStudy end to end; editor and naming fixes; signal-check recipe (#127) (9127d19)
+- say "1 value", not "1 values", in the pipeline editor's status (#126) (c05ecc4)
+
+## 🔨 Maintenance
+- Bump version to 0.9.4 (89a5643)
+
+## 📊 Statistics
+- **Commits**: 4
+- **Contributors**: 2
+- **Files changed**:  21 files changed, 735 insertions(+), 76 deletions(-)
+
+---
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-bridge/compare/v0.9.3...v0.9.4
+
+---
+
+## 📦 Installation
+
+### macOS
+- **Apple Silicon (M1/M2/M3)**: Download `HyperStudy-Bridge-v0.9.4-aarch64-apple-darwin.dmg`
+- **Intel Macs**: Download `HyperStudy-Bridge-v0.9.4-x86_64-apple-darwin.dmg`
+
+Open the DMG and drag HyperStudy Bridge to your Applications folder.
+
+All macOS builds are signed and notarized by Apple.
+
+### Windows
+- Download `HyperStudy-Bridge-v0.9.4-x86_64-windows.msi`
+
+> **Note**: Windows may show a SmartScreen warning on first run.
+> Click "More info" → "Run anyway" to proceed.
+
+### Linux
+- Download `HyperStudy-Bridge-v0.9.4-x86_64-linux.AppImage`
+
+Make executable and run:
+\`\`\`bash
+chmod +x HyperStudy-Bridge-*.AppImage
+./HyperStudy-Bridge-*.AppImage
+\`\`\`
+
+---
+
+
 ### v0.9.3
 
 **Released:** 2026-11-26
