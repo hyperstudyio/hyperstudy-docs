@@ -310,6 +310,24 @@ npm run tauri build
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.9.5
+
+**Released:** 2026-12-03
+
+## What's Changed
+
+### New Features
+- **FRENZ (openfrenz connection): breathing and oxygen from the pulse sensor.** Two new signals, published as `<band>_BREATHING_openfrenz` and `<band>_OXYGEN_openfrenz`, shown as tiles in the live view and available as blocks in the pipeline editor. **Experimental: uncalibrated and not checked against a reference instrument.** The oxygen percentage in particular should be read for changes within a session, not as a level.
+
+### Technical
+- Removed the Stronghold vault migration and its dependencies, which clears two Rust security advisories. Bridge 0.9.1 to 0.9.4 moved saved FRENZ credentials from the old `vault.hold` file to the operating system's credential store. This version no longer reads that file and deletes a leftover one at start-up.
+
+### Upgrading from 0.8 or earlier
+If you skip 0.9.1 to 0.9.4, enter the FRENZ band name and product key again under **Configure**.
+
+---
+
+
 ### v0.9.4
 
 **Released:** 2026-12-01
