@@ -45,6 +45,29 @@ its layers.
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.1.7
+
+**Released:** 2026-12-29
+
+#### What's Changed
+* Sound events on a Mac before macOS 15.1 run on the CPU by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/61
+* RunPod's REST API v2 (v1 was retired), runpodctl 3.2.0, version 0.1.7 by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/62
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-perception/compare/v0.1.6...v0.1.7
+
+#### Install
+
+```sh
+uv tool install hyperstudy-perception     # or: pip install hyperstudy-perception
+perception doctor
+```
+
+The HyperStudy Annotator app installs and updates it on its own.
+
+
+---
+
 ### v0.1.6
 
 **Released:** 2026-11-02
