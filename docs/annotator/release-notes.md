@@ -11,6 +11,25 @@ offer to install it. The perception pipeline the app runs has its own
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.0.7
+
+**Released:** 2026-12-30
+
+#### API spending limit
+
+- When a run's API steps are estimated above the limit, Extract now says so in plain words and offers two ways on: **Raise it for this run**, or **change the limit in Settings**. Before, Start run was held with only a command-line flag in the footer. This mostly affects a whole run on RunPod for a long video, whose API steps are estimated from the video's length.
+- A raise applies only to what is chosen now: another video, graph, machine or set of steps starts from the limit again, and so does a limit changed in Settings afterwards.
+- **Settings > Models > API spending** has a new **API limit per run**, kept per user. It stands in for each graph's own cap on every run, above it or below; leave it empty to use the graph's own. A cloud GPU's time is not counted against it.
+
+#### What's Changed
+* An API limit you can raise: in Extract's warning for one run, and kept in Settings by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/71
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-annotator/compare/v0.0.6...v0.0.7
+
+
+---
+
 ### v0.0.6
 
 **Released:** 2026-11-12
