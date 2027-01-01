@@ -45,6 +45,28 @@ its layers.
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.1.9
+
+**Released:** 2027-01-01
+
+#### What's Changed
+* One import of a pod run at a time; Prosody's 10 s window; Face tracks' side files a track at a time; version 0.1.9 by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/64
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-perception/compare/v0.1.8...v0.1.9
+
+#### Install
+
+```sh
+uv tool install hyperstudy-perception     # or: pip install hyperstudy-perception
+perception doctor
+```
+
+The HyperStudy Annotator app installs and updates it on its own.
+
+
+---
+
 ### v0.1.7
 
 **Released:** 2026-12-29
