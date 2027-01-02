@@ -45,6 +45,28 @@ its layers.
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.1.11
+
+**Released:** 2027-01-02
+
+#### What's Changed
+* Shot captions: names a classification reply leaves out are asked for again (0.1.11) by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/69
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-perception/compare/v0.1.10...v0.1.11
+
+#### Install
+
+```sh
+uv tool install hyperstudy-perception     # or: pip install hyperstudy-perception
+perception doctor
+```
+
+The HyperStudy Annotator app installs and updates it on its own.
+
+
+---
+
 ### v0.1.10
 
 **Released:** 2027-01-02
