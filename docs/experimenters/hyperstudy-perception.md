@@ -45,6 +45,31 @@ its layers.
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.1.10
+
+**Released:** 2027-01-02
+
+#### What's Changed
+* Shot captions: Haiku replies are no longer cut off on a long video (0.1.10) by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/65
+* A step keeps each reply it paid for, and a failed run comes back with them by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/66
+* continue RUN: a run that stopped short is carried on, its finished steps kept by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/67
+* remote continue HOST RUN: a run is carried on at a lab server or on a new pod by @ljchang in https://github.com/hyperstudyio/hyperstudy-perception/pull/68
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-perception/compare/v0.1.9...v0.1.10
+
+#### Install
+
+```sh
+uv tool install hyperstudy-perception     # or: pip install hyperstudy-perception
+perception doctor
+```
+
+The HyperStudy Annotator app installs and updates it on its own.
+
+
+---
+
 ### v0.1.9
 
 **Released:** 2027-01-01
