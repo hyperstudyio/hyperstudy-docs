@@ -11,6 +11,22 @@ offer to install it. The perception pipeline the app runs has its own
 
 <!-- RELEASE_NOTES_START -->
 
+### v0.0.8
+
+**Released:** 2027-01-02
+
+#### What's Changed
+* View-only bundles and HLS streams for the annotator package by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/72
+* Measures drawn as lines, and a light look, for the annotator package by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/74
+* Extract: New run sits beside the video once a run has ended by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/73
+* Continue: finish a run that failed or was canceled, where it was or on another machine by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/75
+* Version 0.0.8 by @ljchang in https://github.com/hyperstudyio/hyperstudy-annotator/pull/76
+
+
+**Full Changelog**: https://github.com/hyperstudyio/hyperstudy-annotator/compare/v0.0.7...v0.0.8
+
+---
+
 ### v0.0.7
 
 **Released:** 2026-12-30
